@@ -1,0 +1,150 @@
+/* public/style-laundry.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+:root {
+    --primary-blue: #0d6efd;
+    --accent-teal: #26a5b9;
+    --accent-yellow: #f7b731;
+    --bg-light: #f0f9ff;
+    --text-dark: #2c3e50;
+    --text-muted: #6c757d;
+}
+
+body { 
+    background-color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* ==================================
+   1. HERO SECTION (Tampilan Utama)
+   ================================== */
+.hero-section {
+    background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%);
+    padding: 100px 0;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, var(--primary-blue), var(--accent-teal));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-title span {
+    color: var(--accent-teal);
+    -webkit-text-fill-color: initial;
+}
+
+.hero-subtitle {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+.btn-schedule {
+    background-color: var(--primary-blue);
+    color: white;
+    font-weight: 600;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+    transition: 0.3s;
+}
+
+.btn-schedule:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+    color: white;
+}
+
+.hero-image-container {
+    position: relative;
+}
+
+.hero-img {
+    max-width: 100%;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.bubble-decoration {
+    position: absolute;
+    opacity: 0.2;
+}
+
+/* ==================================
+   2. CRUD SECTION (Halaman Tabel)
+   ================================== */
+.crud-section {
+    background-color: var(--bg-light);
+    padding: 80px 0;
+    min-height: 100vh;
+}
+
+.section-title {
+    color: var(--primary-blue);
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.card-crud {
+    border-radius: 25px !important;
+    border: none;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(13, 110, 253, 0.08) !important;
+}
+
+.table-laundry thead th {
+    background: linear-gradient(90deg, var(--accent-teal), var(--primary-blue)) !important;
+    color: white !important;
+    border: none;
+    padding: 18px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-add {
+    background-color: var(--accent-yellow) !important;
+    color: #fff !important;
+    font-weight: 700 !important;
+    border-radius: 50px !important;
+    padding: 10px 25px !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(247, 183, 49, 0.3);
+}
+
+.btn-add:hover {
+    background-color: #e6a71e !important;
+}
+
+.badge-no-trx {
+    background-color: #ebfaff;
+    color: var(--accent-teal);
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+/* Modal Styling */
+.modal-content {
+    border-radius: 20px;
+    border: none;
+}
